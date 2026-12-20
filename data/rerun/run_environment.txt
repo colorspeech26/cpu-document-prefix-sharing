@@ -1,0 +1,9 @@
+UTC: 2026-12-20T05:19:21Z
+CPU:  INTEL(R) XEON(R) PLATINUM 8573C
+Run CPU affinity: Cpus_allowed_list:	0-2
+Compiler: c++ (Debian 14.2.0-19) 14.2.0
+Kernel: Linux 6.18.64 x86_64 GNU/Linux
+Engine: llama.cpp b11798 archive SHA-256 verified
+Modes: 1 batched/duplicate, 2 shared, 4 independent. One pass, six documents, sequential model execution.
+CPU backend loaded for both models: libggml-cpu-zen4.so
+Observed completion UTC: 2026-12-20T05:22:56Z

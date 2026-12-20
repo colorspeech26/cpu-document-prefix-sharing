@@ -1,0 +1,15 @@
+{
+  "artifacts": {
+    "stage77_small_rows.jsonl": {
+      "sha256": "8dac42d555e3605856994c6fed891efce156070a91bbadb4df7dffd31c0796d8",
+      "bytes": 6497,
+      "rows": 18
+    },
+    "stage77_qwen_rows.jsonl": {
+      "sha256": "38091dea24cab08f9f71bd74b0cfe053c0510d5ea3e8a399b15555359ac0e0bd",
+      "bytes": 5960,
+      "rows": 18
+    }
+  },
+  "kind": "single_pass_same_sample_native_e1_rerun"
+}

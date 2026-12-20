@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "archived_original_cpu_outputs",
+  "artifacts": {
+    "stage77_small_rows.jsonl": {
+      "sha256": "4fecb7942fce894b4e047024e588850e669096b9d4613e332479c097ac025bbe",
+      "bytes": 6501,
+      "rows": 18
+    },
+    "stage77_qwen_rows.jsonl": {
+      "sha256": "60b0f51cae991a88a66f5b56829c4d6f5b80ad47e153e315daf287f152f43e7f",
+      "bytes": 5957,
+      "rows": 18
+    },
+    "stage80_small_rows.jsonl": {
+      "sha256": "6c154260bc0734454a286f0acc1758b6b110aaaefa9d05dd3ade769704ef810a",
+      "bytes": 17961,
+      "rows": 72
+    },
+    "stage80_qwen_rows.jsonl": {
+      "sha256": "e82a576208fb865b4070c9268f9ba5feb4c3b618b0a3a8c8de0ed5905afedec1",
+      "bytes": 18958,
+      "rows": 72
+    }
+  },
+  "fixture_sha256": {
+    "spec77.tsv": "936f429a0bdc3e1b8495bc23951b5f0291f1666159286794f5b9c10c56b11ac9",
+    "spec80.tsv": "c3dddec92f7198fdbd32292fde2c006081864b7e8145ba1b13f3f39de5089c39",
+    "references77.json": "952deea91eb6cad99ad2a06e58d8c845e69e3b251f9dca9381a1a39962e58d43",
+    "refs80.json": "f44c11cfa5e170c625d8315d4f5c2f8a2d518d03d9ad9d05934772aa09643e7d"
+  }
+}

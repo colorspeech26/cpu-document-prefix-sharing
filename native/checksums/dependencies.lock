@@ -1,0 +1,4 @@
+engine.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b11798/llama-b11798-bin-ubuntu-x64.tar.gz 9342761b01a8d82e0567c9673d3dd8f6264964e0ccb27a008193853c757cf563
+small.gguf https://huggingface.co/bartowski/Qwen_Qwen3.5-0.8B-GGUF/resolve/f36b1ea49a332ede8fe5f389bbf5b3575ef71f48/Qwen_Qwen3.5-0.8B-Q4_K_M.gguf fb044e93939a70469c905781334f5de1e6c8b608ced6cbc8c9249bd4127d9526
+qwen.gguf https://huggingface.co/SoAIHQ/Qwen3.5-2B-GGUF/resolve/377fa65bb36aa83414de1ab3b40f6f15b0324cdc/Qwen3.5-2B-Q4_K_M.gguf a8b50de00b780c0f3c16f07cb041a1ecd678b6e22fd8cde91e57fe4b5031523b
+squad_validation.json https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json 95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9

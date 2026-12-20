@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="t d">
+<title id="t">Same cache budget, different results</title><desc id="d">Median input prefill tokens avoided by replay workload. At an 8192-token budget, grouped 88.81%, hot 65.51%, uniform 30.13%, cyclic 0%.</desc>
+<rect width="760" height="270" rx="14" fill="#f3f6fa"/>
+<g fill="#18324a" font-family="system-ui,Arial,sans-serif"><text x="26" y="38" font-size="24" font-weight="700">Same cache budget, different results</text>
+<text x="26" y="64" font-size="14">Synthetic replay · median input prefill tokens avoided · capacity: 8,192 prefix tokens</text>
+<g font-size="16"><text x="26" y="105">Grouped</text><text x="26" y="141">4 hot documents</text><text x="26" y="177">Uniform access</text><text x="26" y="213">Cyclic scan</text></g>
+<g fill="#dbe4ed"><rect x="177" y="88" width="490" height="23" rx="4"/><rect x="177" y="124" width="490" height="23" rx="4"/><rect x="177" y="160" width="490" height="23" rx="4"/><rect x="177" y="196" width="490" height="23" rx="4"/></g>
+<g fill="#137a76"><rect x="177" y="88" width="435.17" height="23" rx="4"/><rect x="177" y="124" width="321.00" height="23" rx="4"/><rect x="177" y="160" width="147.64" height="23" rx="4"/></g>
+<g font-size="14" font-weight="650"><text x="682" y="105">88.81%</text><text x="682" y="141">65.51%</text><text x="682" y="177">30.13%</text><text x="682" y="213">0%</text></g>
+<text x="26" y="250" font-size="13">Workload counts only. No model execution or latency measurement in this replay.</text></g></svg>

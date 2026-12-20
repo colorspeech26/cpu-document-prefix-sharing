@@ -1,0 +1,5 @@
+# Document-Scoped Prefix Sharing for CPU LLM Inference: Paired Measurements and Cache-Locality Limits
+
+We evaluate document-scoped prefix sharing for CPU-only, same-document question answering. On six SQuAD passages with three questions each, shared prefill reduces aggregate wall time by 1.66× and 1.77× for Qwen3.5-0.8B and 2B relative to independent prefill, with 18/18 token-identical outputs per model. The observed shared prefixes range from 103 to 130 tokens. The savings arise primarily in prefill, not generation. In a separate deterministic replay of 100 synthetic traces, request grouping and cyclic scanning save 88.81% and 0% of input prefill tokens, respectively, at a capacity of 8,192 prefix tokens. The replay measures logical work, not inference time. The contribution is an empirical characterization; it is not a new general-purpose prefix-caching algorithm or evidence of GPU replacement.
+
+The complete [Chinese manuscript](paper.zh.md) contains workload definitions, paired comparisons, negative results, and related work.

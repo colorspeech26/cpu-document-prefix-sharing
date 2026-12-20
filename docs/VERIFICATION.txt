@@ -1,0 +1,18 @@
+Fixture byte checks passed (four files).
+small: E1 36/36 paired comparisons; E2 48/48 token-and-stop paired comparisons.
+  archived mode 1: EM=9/18, F1=0.650309
+  archived mode 2: EM=9/18, F1=0.650309
+  archived mode 4: EM=9/18, F1=0.650309
+  Rerun: same-mode historical matches 54/54; new sharing vs A/C 18/18, 18/18; times={1: 27.44834, 2: 17.29644, 4: 28.74859}; C/B=1.66211x
+  rerun mode 1: EM=9/18, F1=0.650309
+  rerun mode 2: EM=9/18, F1=0.650309
+  rerun mode 4: EM=9/18, F1=0.650309
+qwen: E1 36/36 paired comparisons; E2 48/48 token-and-stop paired comparisons.
+  archived mode 1: EM=10/18, F1=0.817791
+  archived mode 2: EM=10/18, F1=0.817791
+  archived mode 4: EM=10/18, F1=0.817791
+  Rerun: same-mode historical matches 54/54; new sharing vs A/C 18/18, 18/18; times={1: 51.712360000000004, 2: 29.33679, 4: 51.897670000000005}; C/B=1.76903x
+  rerun mode 1: EM=10/18, F1=0.817791
+  rerun mode 2: EM=10/18, F1=0.817791
+  rerun mode 4: EM=10/18, F1=0.817791
+Archived artifact integrity and complete pair audit: PASS.
